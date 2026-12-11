@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>READORA – Every Page Has a Story</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="announce">Free shipping on orders over ₹499 &nbsp;|&nbsp; Use code READORA10 for 10% off &nbsp;|&nbsp;
+        Student deals every weekend</div>
+    <header class="hdr">
+        <div class="wrap hrow">
+            <button class="burger" onclick="document.body.classList.toggle('navopen')" aria-label="Menu">☰</button>
+            <a class="logo" href="#/"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#182B49"
+                    stroke-width="1.6">
+                    <path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v13c-3-1-6-1-8 1-2-2-5-2-8-1z" />
+                    <path d="M12 6v13" />
+                </svg>READORA</a>
+            <form class="search" onsubmit="doSearch(event)"><input id="q" placeholder="Search by title, author or ISBN"
+                    aria-label="Search"><button>Search</button></form>
+            <nav class="icons"><a href="#/account" title="Account" id="acc">Account</a><a href="#/account/wishlist"
+                    title="Wishlist">♡ <b id="wc">0</b></a><a href="#/cart" title="Cart">Cart <b id="cc">0</b></a></nav>
+        </div>
+        <nav class="cats">
+            <div class="wrap" id="catnav"></div>
+        </nav>
+    </header>
+    <main id="app"></main>
+    <footer>
+        <div class="wrap fgrid">
+            <div>
+                <div class="logo light">READORA</div>
+                <p>Every Page Has a Story.</p>
+                <p class="sm">An independent bookstore for curious readers.</p>
+            </div>
+            <div>
+                <h4>Company</h4><a href="#/page/about">About READORA</a><a href="#/page/contact">Contact Us</a><a
+                    href="#/page/faq">FAQ</a>
+            </div>
+            <div>
+                <h4>Help</h4><a href="#/page/shipping">Shipping Information</a><a href="#/page/returns">Returns and
+                    Refunds</a><a href="#/page/privacy">Privacy Policy</a><a href="#/page/terms">Terms and
+                    Conditions</a>
+            </div>
+            <div>
+                <h4>Follow</h4><a href="#/page/social">Instagram</a><a href="#/page/social">X / Twitter</a><a
+                    href="#/page/social">Facebook</a><a href="#/admin">Admin</a>
+            </div>
+        </div>
+        <div class="copy">© 2026 READORA. Demo store: payments are simulated, no real transactions occur.</div>
+    </footer>
+    <div id="toast"></div>
+    <div id="modal"></div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
